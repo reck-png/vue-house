@@ -8,7 +8,7 @@ export default {
   address: "XXXXX",
   googleSrc: "",
   googleLink: "",
-  phone: "06-2690111",
+  phone: "06-2555588",
   fbLink: "https://www.facebook.com/profile.php?id=61594634672650",
   fbMessage: "https://m.me/61594634672650",
   //line: "https://lin.ee/qakWswp",
